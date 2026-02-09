@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Phishing Detector</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <div class="icon">🛡️</div>
+        <h1>Phishing Detector</h1>
+        <p>
+            Enter a website URL to check whether it is secure or a phishing attempt.
+        </p>
+    </div>
+
+    <div class="card">
+        <label>Website URL</label>
+        <input type="text" id="urlInput" placeholder="https://example.com">
+        <button id="scanBtn">🔍 Scan URL</button>
+    </div>
+
+    <div id="loading" class="loading hidden">
+        Scanning website security...
+    </div>
+
+    <!-- RESULT -->
+    <div id="result" class="result hidden">
+        <h2 id="statusText" class="status"></h2>
+        <p id="reasonText" class="reason"></p>
+    </div>
+</div>
+
+<script src="/static/js/script.js"></script>
+</body>
+</html>

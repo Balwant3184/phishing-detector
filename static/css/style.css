@@ -1,0 +1,143 @@
+* {
+    box-sizing: border-box;
+    font-family: Segoe UI, sans-serif;
+}
+
+body {
+    background: #f9fafb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 600px;
+    width: 100%;
+    padding: 20px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.icon {
+    font-size: 40px;
+    color: #0f766e;
+}
+
+.header h1 {
+    font-size: 28px;
+    margin: 10px 0;
+}
+
+.header p {
+    color: #6b7280;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+label {
+    font-weight: 600;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0 18px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #0f766e;
+    color: white;
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #115e59;
+}
+
+.hidden {
+    display: none;
+}
+
+/* LOADING SCANNER ---*/
+
+.loading {
+    margin-top: 20px;
+    text-align: center;
+    font-weight: 600;
+    color: #0f766e;
+    animation: pulse 1.2s infinite;
+}
+
+@keyframes pulse {
+    0% { opacity: 0.4; }
+    50% { opacity: 1; }
+    100% { opacity: 0.4; }
+}
+
+/*  RESULT BOX */
+
+.result {
+    margin-top: 20px;
+    padding: 40px 20px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* Secure--- */
+.result-secure {
+    background: #7CFF8A;
+}
+
+.result-phishing {
+    background: #FF8A8A;
+}
+
+/* 
+   STATUS BADGE--- */
+
+.status {
+    display: inline-block;
+    padding: 12px 30px;
+    font-size: 34px;
+    font-weight: 900;
+    border-radius: 999px;
+    margin-bottom: 18px;
+    letter-spacing: 2px;
+}
+
+.secure {
+    background: white;
+    color: #16a34a;
+    box-shadow: 0 0 25px rgba(22, 163, 74, 0.6);
+}
+
+.phishing {
+    background: white;
+    color: #dc2626;
+    box-shadow: 0 0 25px rgba(220, 38, 38, 0.6);
+}
+
+.reason {
+    max-width: 500px;
+    margin: auto;
+    font-size: 15px;
+    line-height: 1.8;
+    font-weight: 500;
+}

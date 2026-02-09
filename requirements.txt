@@ -1,0 +1,9 @@
+flask
+flask-cors
+requests
+tldextract
+python-whois
+scikit-learn
+pandas
+numpy
+gunicorn
